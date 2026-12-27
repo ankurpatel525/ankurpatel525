@@ -1,46 +1,102 @@
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Ankur+Kumar+Patel;Data+Analyst;Aspiring+Data+Scientist;Machine+Learning+Enthusiast" />
-</p>
-
 <h1 align="center">Hi 👋, I'm Ankur Kumar Patel</h1>
-<h3 align="center">Data Analyst | Aspiring Data Scientist</h3>
 
 <p align="center">
-  B.Tech Graduate in Computer Science (AI & ML)
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data+Analyst;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;AI+%26+ML+Graduate" />
 </p>
 
+<h3 align="center">B.Tech Graduate in Computer Science (AI & ML)</h3>
+
 <p align="center">
-  Passionate about Data Analytics, Machine Learning
-  and solving real-world problems using data.
+  Passionate about transforming raw data into meaningful insights
+  and building Machine Learning solutions to solve real-world problems.
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech Graduate in Computer Science (AI & ML)
-- 📊 Interested in Data Analytics and Data Science
-- 🤖 Learning and building Machine Learning projects
-- 💡 Passionate about transforming data into meaningful insights
-- 📍 Based in India
+- 🎓 B.Tech Graduate in Computer Science (AI & ML).
+- 📊 Interested in Data Analytics and Data Science.
+- 🤖 Building Machine Learning and Deep Learning projects.
+- 💡 Passionate about data-driven decision making.
+- 🌱 Continuously learning new technologies.
+- 📍 Based in India.
 
-### 🛠️ Technical Skills
+---
 
-- **Languages:** Python, SQL
-- **Data Analytics:** Excel, Power BI, Pandas, NumPy
-- **Machine Learning:** Scikit-learn, Deep Learning, NLP
-- **Tools:** Git, GitHub, Streamlit, Docker
+## 🛠️ Technical Skills
 
-### 🚀 Featured Projects
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,git,github,docker" />
+</p>
 
-- [Sentiment Analysis on Product Reviews](https://github.com/ankurpatel525/ML-Preject)
-- [Bank Churn Prediction](https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction)
-- [Internship Projects](https://github.com/ankurpatel525/Internship-project)
-- [DSA Bootcamp](https://github.com/ankurpatel525/Bootscamp-project-in-DSA)
+**Data Analytics:** Excel, Power BI, Pandas, NumPy
 
-### 📫 Connect With Me
+**Machine Learning:** Scikit-learn, Deep Learning, NLP
 
-- Email: ankurkumarpatel525@gmail.com
-- GitHub: [@ankurpatel525](https://github.com/ankurpatel525)
+**Tools:** Streamlit, FastAPI, Jupyter Notebook
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Sentiment Analysis on Product Reviews
+- NLP-based sentiment classification.
+- TF-IDF and Logistic Regression.
+- Built using Python and Streamlit.
+
+🔗 [View Project](https://github.com/ankurpatel525/ML-Preject)
+
+### 2. Bank Churn Prediction
+- Predicting customer churn using Machine Learning.
+- Data preprocessing and model evaluation.
+
+🔗 [View Project](https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction)
+
+### 3. Internship Projects
+- Machine Learning and Data Science practice projects.
+
+🔗 [View Project](https://github.com/ankurpatel525/Internship-project)
+
+### 4. DSA Bootcamp
+- Practicing Data Structures and Algorithms.
+
+🔗 [View Project](https://github.com/ankurpatel525/Bootscamp-project-in-DSA)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ankurpatel525&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankurpatel525&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankurpatel525&theme=tokyo-night" width="100%"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/ankurpatel525">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:ankurkumarpatel525@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b>
+</p>
 
