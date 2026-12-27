@@ -1,122 +1,124 @@
-
-<h1 align="center">Hi 👋, I'm Ankur Kumar Patel</h1>
-
+<!-- Header Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data+Analyst;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;AI+%26+ML+Graduate" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ankur%20Kumar%20Patel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Machine%20Learning&descSize=18&descAlignY=57" width="100%" alt="Ankur Kumar Patel"/>
 </p>
 
-<h3 align="center">B.Tech Graduate in Computer Science (AI & ML)</h3>
-
 <p align="center">
-  Passionate about transforming raw data into meaningful insights
-  and building Machine Learning solutions to solve real-world problems.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+Welcome+to+my+profile;Data+Analyst;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;AI+%26+ML+Graduate" alt="Typing animation"/>
 </p>
 
----
+<p align="center">
+  <a href="mailto:ankurkumarpatel525@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/ankurpatel525"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=ankurpatel525&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Graduate in Computer Science (AI & ML).
-- 📊 Interested in Data Analytics and Data Science.
-- 🤖 Building Machine Learning and Deep Learning projects.
-- 💡 Passionate about data-driven decision making.
-- 🌱 Continuously learning new technologies.
-- 📍 Based in India.
+```python
+class AnkurPatel:
+    education = "B.Tech in Computer Science (AI & ML)"
+    location  = "India"
+    interests = ["Data Analytics", "Data Science"]
+    building  = ["Machine Learning", "Deep Learning"]
 
----
+    def motto(self):
+        return "Turning raw data into meaningful insights 🚀"
+```
 
+- 🎓 B.Tech Graduate in **Computer Science (AI & ML)**
+- 📊 Interested in **Data Analytics** and **Data Science**
+- 🤖 Building **Machine Learning** and **Deep Learning** projects
+- 💡 Passionate about **data-driven decision making**
+- 🌱 Continuously learning new technologies
 
-## 💻 Technical Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
 
-### 💻 Programming & Data Analytics
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql" height="40" alt="Python and SQL"/>
-  <img src="https://img.shields.io/badge/DSA%20with%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,mysql,sklearn,fastapi,docker,html,css&theme=dark" alt="Tech stack"/>
 </p>
 
-### 🤖 Machine Learning & Artificial Intelligence
-<p align="left">
-  <img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-FF6F61?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-8E44AD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+### 📊 Data Analytics
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/DSA%20with%20Python-FF6F00?style=for-the-badge&logo=python&logoColor=white" alt="DSA with Python"/>
 </p>
 
-### 🛠️ Tools & Technologies
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,fastapi,html,css" height="40" alt="Tools"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+### 🤖 Machine Learning & AI
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=for-the-badge" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/NLP-FF6F61?style=for-the-badge" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-E91E63?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
-### 1. Sentiment Analysis on Product Reviews
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 Sentiment Analysis</h3>
+      <p>NLP-based sentiment classification of product reviews using TF-IDF and Logistic Regression, built with Python and Streamlit.</p>
+      <a href="https://github.com/ankurpatel525/ML-Preject"><img src="https://img.shields.io/badge/View%20Project-FF4B4B?style=for-the-badge&logo=github" alt="View project"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏦 Bank Churn Prediction</h3>
+      <p>Predicting customer churn using Machine Learning, with data preprocessing and model evaluation.</p>
+      <a href="https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction"><img src="https://img.shields.io/badge/View%20Project-8A2BE2?style=for-the-badge&logo=github" alt="View project"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 Internship Projects</h3>
+      <p>Machine Learning and Data Science practice projects.</p>
+      <a href="https://github.com/ankurpatel525/Internship-project"><img src="https://img.shields.io/badge/View%20Project-009688?style=for-the-badge&logo=github" alt="View project"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 DSA Bootcamp</h3>
+      <p>Practicing Data Structures and Algorithms.</p>
+      <a href="https://github.com/ankurpatel525/Bootscamp-project-in-DSA"><img src="https://img.shields.io/badge/View%20Project-F7931E?style=for-the-badge&logo=github" alt="View project"/></a>
+    </td>
+  </tr>
+</table>
 
-- NLP-based sentiment classification.
-- TF-IDF and Logistic Regression.
-- Built using Python and Streamlit.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
 
-🔗 [View Project](https://github.com/ankurpatel525/ML-Preject)
-
-### 2. Bank Churn Prediction
-
-- Predicting customer churn using Machine Learning.
-- Data preprocessing and model evaluation.
-
-🔗 [View Project](https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction)
-
-### 3. Internship Projects
-
-- Machine Learning and Data Science practice projects.
-
-🔗 [View Project](https://github.com/ankurpatel525/Internship-project)
-
-### 4. DSA Bootcamp
-
-- Practicing Data Structures and Algorithms.
-
-🔗 [View Project](https://github.com/ankurpatel525/Bootscamp-project-in-DSA)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ankurpatel525&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankurpatel525&layout=compact&theme=tokyonight" height="165"/>
-</p>
-
----
-
-## 📈 Contribution Graph
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankurpatel525&theme=tokyo-night" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ankurpatel525&theme=tokyonight" width="100%" alt="Profile details"/>
 </p>
-
----
-
-## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/ankurpatel525">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:ankurkumarpatel525@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ankurpatel525&theme=tokyonight" width="49%" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ankurpatel525&theme=tokyonight" width="49%" alt="Top languages"/>
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ankurpatel525&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
-<h3 align="center">Thanks for visiting my profile! 😊</h3>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankurpatel525&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+</p>
 
+<p align="center">
+  <b>✨ Thanks for visiting my profile! 😊 ✨</b>
+</p>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%" alt=""/>
