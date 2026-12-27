@@ -25,15 +25,17 @@
 
 ---
 
-<h2 align="center">🛠️ Technical Skills</h2>
+## 🛠️ Technical Skills
 
-<h3 align="left">Programming Languages</h3>
+### Programming Languages
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-<h3 align="left">Data Analytics</h3>
+### Data Analytics
+
 <p align="left">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
@@ -41,7 +43,8 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-<h3 align="left">Machine Learning & AI</h3>
+### Machine Learning & AI
+
 <p align="left">
   <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge" />
@@ -49,18 +52,20 @@
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 </p>
 
-<h3 align="left">Tools & Technologies</h3>
+### Tools & Technologies
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,html,css" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
---- 
+---
 
 ## 🚀 Featured Projects
 
 ### 1. Sentiment Analysis on Product Reviews
+
 - NLP-based sentiment classification.
 - TF-IDF and Logistic Regression.
 - Built using Python and Streamlit.
@@ -68,17 +73,20 @@
 🔗 [View Project](https://github.com/ankurpatel525/ML-Preject)
 
 ### 2. Bank Churn Prediction
+
 - Predicting customer churn using Machine Learning.
 - Data preprocessing and model evaluation.
 
 🔗 [View Project](https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction)
 
 ### 3. Internship Projects
+
 - Machine Learning and Data Science practice projects.
 
 🔗 [View Project](https://github.com/ankurpatel525/Internship-project)
 
 ### 4. DSA Bootcamp
+
 - Practicing Data Structures and Algorithms.
 
 🔗 [View Project](https://github.com/ankurpatel525/Bootscamp-project-in-DSA)
@@ -104,7 +112,7 @@
 
 ## 📫 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/ankurpatel525">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
@@ -115,7 +123,6 @@
 
 ---
 
-<p align="center">
-  <b>Thanks for visiting my profile! 😊</b>
-</p>
+<h3 align="center">Thanks for visiting my profile! 😊</h3>
+
 
