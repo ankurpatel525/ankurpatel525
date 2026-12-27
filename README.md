@@ -46,39 +46,17 @@ class AnkurPatel:
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💬 Sentiment Analysis on Product Reviews</h3>
-      <p>Finding customer opinions in product reviews using NLP techniques.</p>
-      <a href="https://github.com/ankurpatel525/ML-Preject"><img src="https://img.shields.io/badge/View%20Project-FF4B4B?style=for-the-badge&logo=github" alt="View project"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 Movie Recommendation System</h3>
-      <p>Suggests movies to users.</p>
-      <a href="https://github.com/ankurpatel525/Movie-Recommendation-System"><img src="https://img.shields.io/badge/View%20Project-E91E63?style=for-the-badge&logo=github" alt="View project"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏦 Bank Churn Prediction</h3>
-      <p>Predicting customer churn using Machine Learning.</p>
-      <a href="https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction"><img src="https://img.shields.io/badge/View%20Project-8A2BE2?style=for-the-badge&logo=github" alt="View project"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 Amazon Sales Analysis</h3>
-      <p>Analysing Amazon sales data to find useful insights.</p>
-      <a href="https://github.com/ankurpatel525/Amazon-Sales-Analysis"><img src="https://img.shields.io/badge/View%20Project-F7931E?style=for-the-badge&logo=github" alt="View project"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 DSA Bootcamp</h3>
-      <p>Practicing Data Structures and Algorithms.</p>
-      <a href="https://github.com/ankurpatel525/Bootscamp-project-in-DSA"><img src="https://img.shields.io/badge/View%20Project-009688?style=for-the-badge&logo=github" alt="View project"/></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ankurpatel525/ML-Preject"><img src="./card-sentiment.svg" width="49%" alt="Sentiment Analysis"/></a>
+  <a href="https://github.com/ankurpatel525/Movie-Recommendation-System"><img src="./card-movie.svg" width="49%" alt="Movie Recommendation"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction"><img src="./card-churn.svg" width="49%" alt="Bank Churn Prediction"/></a>
+  <a href="https://github.com/ankurpatel525/Amazon-Sales-Analysis"><img src="./card-sales.svg" width="49%" alt="Sales Dashboard"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ankurpatel525/Bootscamp-project-in-DSA"><img src="./card-dsa.svg" width="49%" alt="DSA Bootcamp"/></a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
 
@@ -98,14 +76,7 @@ class AnkurPatel:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankurpatel525&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
-</p>
-
-<p align="center">
-  <b>✨ Thanks for visiting my profile! 😊 ✨</b>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%" alt=""/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankurpatel525&theme=tokyo-night&hide_border=true&area=true"  
 
 
 
