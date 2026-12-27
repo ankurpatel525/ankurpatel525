@@ -25,7 +25,6 @@
 
 ---
 
-
 <h2 align="center">🛠️ Technical Skills</h2>
 
 <h3 align="left">Programming Languages</h3>
