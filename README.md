@@ -38,31 +38,36 @@ class AnkurPatel:
 
 ## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,mysql,sklearn,fastapi,docker,html,css&theme=dark" alt="Tech stack"/>
-</p>
-
-### 📊 Data Analytics
+### 📊 Programming & Data Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/DSA%20with%20Python-FF6F00?style=for-the-badge&logo=python&logoColor=white" alt="DSA with Python"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power%20BI-B8860B?style=for-the-badge" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Pandas-6A1B9A?style=for-the-badge" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-1565C0?style=for-the-badge" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/DSA%20with%20Python-E65100?style=for-the-badge" alt="DSA with Python"/>
 </p>
 
 ### 🤖 Machine Learning & AI
 
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=for-the-badge" alt="Deep Learning"/>
-  <img src="https://img.shields.io/badge/NLP-FF6F61?style=for-the-badge" alt="NLP"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-E91E63?style=for-the-badge" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Deep%20Learning-5E35B1?style=for-the-badge" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/NLP-D81B60?style=for-the-badge" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-C2185B?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-EF6C00?style=for-the-badge" alt="Scikit-learn"/>
+</p>
+
+### 🛠️ Tools & Web
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge" alt="Docker"/>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge" alt="HTML"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge" alt="CSS"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" alt=""/>
@@ -129,4 +134,5 @@ class AnkurPatel:
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%" alt=""/>
+
 
