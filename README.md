@@ -72,26 +72,33 @@ class AnkurPatel:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 Sentiment Analysis</h3>
-      <p>NLP-based sentiment classification of product reviews using TF-IDF and Logistic Regression, built with Python and Streamlit.</p>
+      <h3>💬 Sentiment Analysis on Product Reviews</h3>
+      <p>Finding customer opinions in product reviews using NLP techniques.</p>
       <a href="https://github.com/ankurpatel525/ML-Preject"><img src="https://img.shields.io/badge/View%20Project-FF4B4B?style=for-the-badge&logo=github" alt="View project"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🏦 Bank Churn Prediction</h3>
-      <p>Predicting customer churn using Machine Learning, with data preprocessing and model evaluation.</p>
-      <a href="https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction"><img src="https://img.shields.io/badge/View%20Project-8A2BE2?style=for-the-badge&logo=github" alt="View project"/></a>
+      <h3>🎬 Movie Recommendation System</h3>
+      <p>Suggests movies to users.</p>
+      <a href="https://github.com/ankurpatel525/Movie-Recommendation-System"><img src="https://img.shields.io/badge/View%20Project-E91E63?style=for-the-badge&logo=github" alt="View project"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 Internship Projects</h3>
-      <p>Machine Learning and Data Science practice projects.</p>
-      <a href="https://github.com/ankurpatel525/Internship-project"><img src="https://img.shields.io/badge/View%20Project-009688?style=for-the-badge&logo=github" alt="View project"/></a>
+      <h3>🏦 Bank Churn Prediction</h3>
+      <p>Predicting customer churn using Machine Learning.</p>
+      <a href="https://github.com/ankurpatel525/deep-learning-project-Bank-Churn-Prediction"><img src="https://img.shields.io/badge/View%20Project-8A2BE2?style=for-the-badge&logo=github" alt="View project"/></a>
     </td>
+    <td width="50%" valign="top">
+      <h3>🛒 Amazon Sales Analysis</h3>
+      <p>Analysing Amazon sales data to find useful insights.</p>
+      <a href="https://github.com/ankurpatel525/Amazon-Sales-Analysis"><img src="https://img.shields.io/badge/View%20Project-F7931E?style=for-the-badge&logo=github" alt="View project"/></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🧩 DSA Bootcamp</h3>
       <p>Practicing Data Structures and Algorithms.</p>
-      <a href="https://github.com/ankurpatel525/Bootscamp-project-in-DSA"><img src="https://img.shields.io/badge/View%20Project-F7931E?style=for-the-badge&logo=github" alt="View project"/></a>
+      <a href="https://github.com/ankurpatel525/Bootscamp-project-in-DSA"><img src="https://img.shields.io/badge/View%20Project-009688?style=for-the-badge&logo=github" alt="View project"/></a>
     </td>
   </tr>
 </table>
@@ -122,3 +129,4 @@ class AnkurPatel:
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer" width="100%" alt=""/>
+
