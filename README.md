@@ -25,19 +25,39 @@
 
 ---
 
-## 🛠️ Technical Skills
 
+<h2 align="center">🛠️ Technical Skills</h2>
+
+<h3 align="left">Programming Languages</h3>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,git,github,docker" />
+  <img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-**Data Analytics:** Excel, Power BI, Pandas, NumPy
+<h3 align="left">Data Analytics</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
 
-**Machine Learning:** Scikit-learn, Deep Learning, NLP
+<h3 align="left">Machine Learning & AI</h3>
+<p align="left">
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-008080?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
-**Tools:** Streamlit, FastAPI, Jupyter Notebook
+<h3 align="left">Tools & Technologies</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,html,css" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
 
----
+--- 
 
 ## 🚀 Featured Projects
 
