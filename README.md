@@ -1,6 +1,7 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=230&amp;section=header&amp;text=Ankur%20Kumar%20Patel&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Data%20Science%20%26%20Analytics%20Enthusiast%20%7C%20Machine%20Learning&amp;descSize=18&amp;descAlignY=57" width="100%" alt="Ankur Kumar Patel"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:667eea,100:764ba2&amp;height=230&amp;section=header&amp;text=Ankur%20Kumar%20Patel&amp;fontSize=48&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Data%20Science%20%26%20Analytics%20Enthusiast%20%7C%20Machine%20Learning&amp;descSize=18&amp;descColor=ffffff&amp;descAlignY=57" width="100%" alt="Ankur Kumar Patel"/>
+</p>
 </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+Welcome+to+my+profile;Data+Analyst;Aspiring+Data+Scientist;Machine+Learning+Enthusiast;AI+%26+ML+Graduate" alt="Typing animation"/>
