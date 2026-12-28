@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ankur%20Kumar%20Patel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Machine%20Learning&descSize=18&descAlignY=57" width="100%" alt="Ankur Kumar Patel"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ankur%20Kumar%20Patel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%26%20Analytics%20Enthusiast%20%7C%20Machine%20Learning&fontSize=18&fontColor=ffffff&descAlignY=57" width="100%" alt="Ankur Kumar Patel"/>
 </p>
 
 <p align="center">
